@@ -1,0 +1,367 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/*Стилизация абзацев с помощью селекторов класса и идентификатора*/
+/*.paragraph {*/
+/*    font-size: 20px;*/
+/*    padding: 20px;*/
+/*}*/
+
+/*.paragraph.green-text {*/
+/*    color: green;*/
+/*}*/
+
+/*.paragraph.blue-text {*/
+/*    color: blue;*/
+/*}*/
+
+/*#unique {*/
+/*    font-size: 25px;*/
+/*    color: gray;*/
+/*    margin-bottom: 50px;*/
+/*}*/
+
+/*Создание галереи изображений со стилизацией*/
+/*.title {*/
+/*    font-size: 25px;*/
+/*    text-align: center;*/
+/*}*/
+
+/*.image-container {*/
+/*    max-width: 500px;*/
+/*    box-shadow: 0 4px 8px black;*/
+/*    margin: 20px auto;*/
+/*}*/
+
+/*.image-container img {*/
+/*    max-width: 100%;*/
+/*}*/
+
+/*figcaption {*/
+/*    margin-top: 10px;*/
+/*    text-align: center;*/
+/*    color: #555;*/
+/*    font-size: 16px;*/
+/*}*/
+
+/*Стилизация списков с использованием классов для цветового оформления*/
+/*.list {*/
+/*    margin: 10px;*/
+/*    padding: 10px;*/
+/*    border: 1px solid black;*/
+/*    list-style-type: none*/
+/*}*/
+
+/*.gray {*/
+/*    color: gray;*/
+/*}*/
+
+/*.blue {*/
+/*    color: blue;*/
+/*}*/
+
+/*.green {*/
+/*    color: green;*/
+/*}*/
+
+/*.orange {*/
+/*    color: orange;*/
+/*}*/
+
+/*.yellow {*/
+/*    color: yellow;*/
+/*}*/
+
+
+/*Стилизация элементов с использованием CSS-классов*/
+/*.span {*/
+/*    margin: 10px;*/
+/*}*/
+
+/*.first {*/
+/*    font-size: 30px;*/
+/*}*/
+
+/*.second {*/
+/*    color: red;*/
+/*}*/
+
+/*.third {*/
+/*    text-decoration: underline;*/
+/*}*/
+
+/*.fourth {*/
+/*    font-style: italic;*/
+/*}*/
+
+/*.fifth {*/
+/*    border-top: 4px solid orange;*/
+/*}*/
+
+/*Стилизация вложенных элементов с помощью CSS-селекторов*/
+/*div > span > span {*/
+/*    color: green;*/
+/*}*/
+
+/*Селективная стилизация текста с использованием CSS-селекторов*/
+/*div > div > span, div > span {*/
+/*    color: green;*/
+/*}*/
+
+/*Стилизация текста с исключением определенного элемента с помощью CSS*/
+/*.green-block {*/
+/*    color: green;*/
+/*}*/
+
+/*.black-text {*/
+/*    color: black;*/
+/*}*/
+
+/*Стилизация текста с использованием CSS-селекторов без изменения HTML-кода*/
+/*.container > span {*/
+/*    color: yellow;*/
+/*}*/
+
+/*.container > div > span {*/
+/*    color: gray;*/
+/*}*/
+
+/*.black-container > span, .black-container > div > span {*/
+/*    color: black;*/
+/*}*/
+
+/*Стилизация HTML-элементов с использованием классов и идентификаторов*/
+/*.s_1 {*/
+/*    color: red;*/
+/*}*/
+
+/*.s_2 {*/
+/*    color: green;*/
+/*}*/
+
+/*#p_1 {*/
+/*    width: 300px;*/
+/*    font-weight: bold;*/
+/*}*/
+
+/*Стилизация элементов с классом .card: выравнивание, ширина и закругление углов*/
+/*.card {*/
+/*    width: 50px;*/
+/*    border-radius: 8px;*/
+/*    border: 1px solid black;*/
+/*    display: inline-block;*/
+/*    margin-right: 10px;*/
+/*    text-align: center;*/
+/*}*/
+
+/*.card_1 {*/
+/*    border-top-left-radius: 20px;*/
+/*    border-bottom-left-radius: 20px;*/
+/*}*/
+
+/*.card_4 {*/
+/*    border-top-right-radius: 20px;*/
+/*    border-bottom-right-radius: 20px;*/
+/*}*/
+
+/*Стилизация навигационного меню: создание горизонтального меню с кнопками*/
+/*.navigation-menu {*/
+/*    display: inline-block;*/
+/*    padding: 15px;*/
+/*}*/
+
+/*.navigation-menu-item {*/
+/*    margin-right: 20px;*/
+/*    cursor: pointer;*/
+/*    text-decoration: none;*/
+/*    color: black;*/
+/*    border: 1px solid black;*/
+/*    border-radius: 8px;*/
+/*    padding: 10px;*/
+/*    background-color: plum;*/
+/*}*/
+
+/*Стилизация списка: создание кастомного списка с фоновыми цветами и отступами*/
+/*.custom-list {*/
+/*    background-color: gray;*/
+/*    padding: 15px;*/
+/*    border-radius: 8px;*/
+/*    max-width: 300px;*/
+/*    margin: 50px auto ;*/
+/*}*/
+
+/*.list-item {*/
+/*    background-color: orange;*/
+/*    padding: 10px;*/
+/*    margin: 5px;*/
+/*    border-radius: 10px;*/
+/*    list-style: none;*/
+/*}*/
+
+/*Стилизация таблицы*/
+/*.table {*/
+/*    margin: 5px;*/
+/*    border-collapse: collapse;*/
+/*    border: 1px solid black;*/
+/*}*/
+
+/*.table-title {*/
+/*    margin-bottom: 5px;*/
+/*    text-align: left;*/
+/*}*/
+
+/*th, td {*/
+/*    padding: 5px;*/
+/*    border: 1px solid black;*/
+/*}*/
+
+/*#first {*/
+/*    border-bottom-width: 1px;*/
+/*    border-bottom-style: dashed;*/
+/*    border-bottom-color: yellow;*/
+/*    color: yellow;*/
+/*    text-decoration: none;*/
+/*}*/
+
+/*#second {*/
+/*    border-bottom-width: 1px;*/
+/*    border-bottom-style: dashed;*/
+/*    border-bottom-color: green;*/
+/*    color: green;*/
+/*    text-decoration: none;*/
+/*}*/
+
+/*Создание и стилизация светофора*/
+/*#main {*/
+/*    width: 100px;*/
+/*    border: 2px solid black;*/
+/*    border-radius: 20px;*/
+/*    padding: 5px;*/
+/*    margin: 5px;*/
+/*}*/
+
+/*.item {*/
+/*    width: 80px;*/
+/*    height: 80px;*/
+/*    margin: 10px;*/
+/*}*/
+
+/*.red {*/
+/*    background-color: red;*/
+/*    border-radius: 100%;*/
+/*}*/
+
+/*.yellow {*/
+/*    background-color: yellow;*/
+/*    border-radius: 100%;*/
+/*}*/
+
+/*.green {*/
+/*    background-color: green;*/
+/*    border-radius: 100%;*/
+/*}*/
+
+
+/*Стилизация родительских блоков и абзацев: управление отступами и границами*/
+/*.main {*/
+/*    width: 70%;*/
+/*    margin: 5px auto 10px;*/
+/*    padding: 10px;*/
+/*    border: 1px solid black;*/
+/*}*/
+
+/*p {*/
+/*    margin: auto;*/
+/*    border: 1px solid black;*/
+/*}*/
+
+/*.first {*/
+/*    margin-top: 10px;*/
+/*    padding: 10px;*/
+/*}*/
+
+/*.second {*/
+/*    margin-top: 25px;*/
+/*    padding: 25px;*/
+/*}*/
+
+
+/*Стилизация абзацев в цвета радуги*/
+/*p {*/
+/*    width: 300px;*/
+/*    margin: auto;*/
+/*    margin-top: 0;*/
+/*    padding: 10px;*/
+/*    padding-left: 25px;*/
+/*    font-weight: bold;*/
+/*    font-size: 25px;*/
+/*    border: 1px solid;*/
+/*}*/
+
+/*.red {*/
+/*    background-color: red;*/
+/*    border-color: red;*/
+/*}*/
+/*.orange {*/
+/*    background-color: orange;*/
+/*    border-color: orange;*/
+/*}*/
+/*.yellow {*/
+/*    background-color: yellow;*/
+/*    border-color: yellow;*/
+/*}*/
+/*.green {*/
+/*    background-color: green;*/
+/*    border-color: green;*/
+/*}*/
+/*.skyblue {*/
+/*    background-color: skyblue;*/
+/*    border-color: skyblue;*/
+/*}*/
+/*.blue {*/
+/*    background-color: blue;*/
+/*    border-color: blue;*/
+/*}*/
+/*.violet {*/
+/*    background-color: violet;*/
+/*    border-color: violet;*/
+/*}*/
+
+
+/*Стилизация абзацев: применение отступов и текстовых эффектов*/
+/*p {*/
+/*    width: 500px;*/
+/*    padding: 16px;*/
+/*    margin: 32px;*/
+/*    border: 1px solid black;*/
+/*}*/
+
+/*#p_2 {*/
+/*    letter-spacing: 1.3px;*/
+/*    white-space: pre;*/
+/*    text-shadow: 1px 1px 2px gray;*/
+/*}*/
+
+
+/*Переопределение стилей*/
+.format {
+    width: 350px;
+    margin: auto;
+    margin-top: 16рх;
+    padding: 16рх;
+    border: 1px solid black;
+}
+
+p#red {
+    color: red;
+}
+
+p#orange {
+    color: orange !important;
+}
+
+p#green {
+    color: green !important;
+}
